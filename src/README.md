@@ -36,3 +36,5 @@ ninja -C build-v6.0.2 airplay_core_so
 ```
 
 产物会自动复制到 `../package/modules/airplay_core.so`。
+
+设备资料：[HoloCubic 平台介绍](https://clocteck.com/pages/holocubic) · [ClocTeck 官网](https://clocteck.com/)

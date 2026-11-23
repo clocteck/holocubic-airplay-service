@@ -1,3 +1,4 @@
+-- [HoloCubic platform](https://clocteck.com/pages/holocubic) | [ClocTeck website](https://clocteck.com/)
 -- HoloCubic AirPlay 1 / RAOP background service.
 -- Author: sunfang1cn@gmail.com
 --

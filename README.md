@@ -4,6 +4,8 @@ AirPlay Service 将 HoloCubic透明小电视 (https://item.taobao.com/item.htm?i
 
 本仓库是独立的 AirPlay Service 工程，不包含 HoloCubic 的其它应用或固件目录。原生模块构建所需的 Host ABI 快照已包含在 [`src/main/module_abi.h`](src/main/module_abi.h)；升级目标固件前，请按 [`README_HOST_ABI.md`](README_HOST_ABI.md) 同步该头文件后重新构建与真机验证。
 
+设备资料：[HoloCubic 平台介绍](https://clocteck.com/pages/holocubic) · [ClocTeck 官网](https://clocteck.com/)
+
 ## 使用要求
 
 - HoloCubic 固件 **1.200 或更高版本**。
